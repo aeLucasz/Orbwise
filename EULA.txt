@@ -1,0 +1,123 @@
+PoeBal - CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA)
+PoeBal - END USER LICENSE AGREEMENT (EULA)
+
+(English version below.)
+
+=====================================================================
+PORTUGUÊS
+=====================================================================
+
+Ao instalar ou usar o PoeBal ("o Software"), você concorda com estes termos.
+Se não concordar, não instale nem use o Software.
+
+1. LICENÇA
+O autor do PoeBal concede a você uma licença gratuita, pessoal, não exclusiva
+e intransferível para instalar e usar o Software nos seus computadores, para
+uso pessoal e não comercial.
+
+2. O QUE NÃO É PERMITIDO
+Você não pode:
+  a) vender, alugar ou cobrar pelo Software, nem incluí-lo em produto pago;
+  b) redistribuir versões modificadas do Software;
+  c) fazer engenharia reversa, descompilar ou desmontar o Software, exceto
+     quando a lei permitir expressamente;
+  d) remover ou alterar avisos de direitos autorais ou deste contrato.
+Você pode compartilhar o link oficial de download do Software.
+
+3. PROPRIEDADE
+O Software é licenciado, não vendido. Todos os direitos não concedidos
+expressamente aqui ficam com o autor.
+
+4. PATH OF EXILE E GRINDING GEAR GAMES
+O PoeBal é um projeto de fã, independente. Não é afiliado, patrocinado nem
+aprovado pela Grinding Gear Games. "Path of Exile", seus nomes, imagens e
+dados pertencem à Grinding Gear Games.
+O Software usa apenas APIs públicas e documentadas da Grinding Gear Games e não
+automatiza ações dentro do jogo. Você é responsável por usar o Software de
+acordo com os Termos de Uso do Path of Exile.
+
+5. DADOS E PRIVACIDADE
+O Software guarda as configurações e os dados no seu próprio computador.
+Ele se conecta a pathofexile.com (preços, trade e login oficial, se você
+usar) e a sites de dados da comunidade para baixar ícones e informações do
+jogo. O autor não coleta nem recebe dados seus.
+O Software só lê o arquivo de log do jogo (Client.txt) e as configurações de
+filtro do jogo se você ativar essas funções. As linhas de chat do log são
+ignoradas e nunca são guardadas.
+
+6. SEM GARANTIA
+O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO, EXPRESSA OU
+IMPLÍCITA. Preços, cálculos de lucro e sugestões são estimativas e podem estar
+errados ou desatualizados. Decisões de compra e venda no jogo são suas.
+
+7. LIMITAÇÃO DE RESPONSABILIDADE
+Na medida máxima permitida por lei, o autor não responde por perdas ou danos
+decorrentes do uso ou da impossibilidade de uso do Software, incluindo perda
+de itens, moedas do jogo, dados ou ações tomadas contra a sua conta.
+
+8. FIM DA LICENÇA
+Esta licença termina automaticamente se você descumprir estes termos. Nesse
+caso, desinstale o Software.
+
+9. MUDANÇAS
+Novas versões do Software podem vir com uma nova versão deste contrato.
+
+=====================================================================
+ENGLISH
+=====================================================================
+
+By installing or using PoeBal ("the Software"), you agree to these terms.
+If you do not agree, do not install or use the Software.
+
+1. LICENSE
+The author of PoeBal grants you a free, personal, non-exclusive,
+non-transferable license to install and use the Software on your computers
+for personal, non-commercial use.
+
+2. RESTRICTIONS
+You may not:
+  a) sell, rent or charge for the Software, or bundle it in a paid product;
+  b) redistribute modified versions of the Software;
+  c) reverse engineer, decompile or disassemble the Software, except where
+     the law expressly allows it;
+  d) remove or alter copyright notices or this agreement.
+You may share the official download link of the Software.
+
+3. OWNERSHIP
+The Software is licensed, not sold. All rights not expressly granted here
+are reserved by the author.
+
+4. PATH OF EXILE AND GRINDING GEAR GAMES
+PoeBal is an independent fan project. It is not affiliated with, sponsored
+or endorsed by Grinding Gear Games. "Path of Exile", its names, images and
+data belong to Grinding Gear Games.
+The Software uses only public, documented Grinding Gear Games APIs and does
+not automate actions in the game. You are responsible for using the
+Software in line with the Path of Exile Terms of Use.
+
+5. DATA AND PRIVACY
+The Software keeps settings and data on your own computer. It connects to
+pathofexile.com (prices, trade and the official login, if you use it) and to
+community data sites to download game icons and information. The author
+does not collect or receive any of your data.
+The Software only reads the game log (Client.txt) and the game's filter
+settings if you turn those features on. Chat lines in the log are ignored
+and never stored.
+
+6. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. Prices, profit calculations and suggestions are estimates and may
+be wrong or out of date. Buying and selling decisions in the game are yours.
+
+7. LIMITATION OF LIABILITY
+To the maximum extent permitted by law, the author is not liable for any
+loss or damage arising from the use of, or inability to use, the Software,
+including loss of items, in-game currency, data or actions taken against
+your account.
+
+8. TERMINATION
+This license ends automatically if you breach these terms. In that case,
+uninstall the Software.
+
+9. CHANGES
+New versions of the Software may come with a new version of this agreement.
