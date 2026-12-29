@@ -1,13 +1,15 @@
-<p align="center"><img src="docs/logo.png" width="110" alt="PoeBal"></p>
+<p align="center"><img src="docs/logo.png" width="110" alt="Orbwise"></p>
 
-<h1 align="center">PoeBal</h1>
+<h1 align="center">Orbwise</h1>
 
 <p align="center"><b>Economia, flips, crafts, price check e filtro de itens para Path of Exile 2.</b><br>
 Economy, flips, crafts, price check and item filter for Path of Exile 2.</p>
 
+<p align="center"><sub>Antes se chamava PoeBal. / Formerly PoeBal.</sub><br>🌐 <a href="https://orbwise.netlify.app">orbwise.netlify.app</a></p>
+
 <p align="center"><a href="../../releases/latest"><b>⬇ Baixar a última versão / Download the latest version</b></a></p>
 
-<p align="center"><img src="docs/visao-geral.png" width="900" alt="PoeBal"></p>
+<p align="center"><img src="docs/visao-geral.png" width="900" alt="Orbwise"></p>
 
 ---
 
@@ -29,8 +31,8 @@ App de desktop (Windows) para quem joga Path of Exile 2. Os preços vêm direto 
 ### Como instalar
 1. Abra a página de [Releases](../../releases/latest).
 2. Baixe um dos arquivos:
-   - `PoeBal-Setup-x.y.z.exe`: instalador, com atalho no menu Iniciar.
-   - `PoeBal-Portable-x.y.z.exe`: roda direto, sem instalar.
+   - `Orbwise-Setup-x.y.z.exe`: instalador, com atalho no menu Iniciar.
+   - `Orbwise-Portable-x.y.z.exe`: roda direto, sem instalar.
 3. Abra o arquivo. O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o app não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
 
 ### Segurança e regras do jogo
@@ -62,8 +64,8 @@ A Windows desktop app for Path of Exile 2 players. Prices come straight from GGG
 ### How to install
 1. Open the [Releases](../../releases/latest) page.
 2. Download one of the files:
-   - `PoeBal-Setup-x.y.z.exe`: installer, with a Start menu shortcut.
-   - `PoeBal-Portable-x.y.z.exe`: runs directly, no install.
+   - `Orbwise-Setup-x.y.z.exe`: installer, with a Start menu shortcut.
+   - `Orbwise-Portable-x.y.z.exe`: runs directly, no install.
 3. Open it. Windows may show "Windows protected your PC" because the app has no paid code signature. Click **More info → Run anyway**.
 
 ### Safety and game rules
@@ -87,5 +89,5 @@ Free for personal use. See the [EULA](EULA.txt).
 
 ---
 
-<sub>PoeBal é um projeto de fã, independente. Não é afiliado nem aprovado pela Grinding Gear Games. Path of Exile é marca da Grinding Gear Games.<br>
-PoeBal is an independent fan project. It is not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.</sub>
+<sub>Orbwise é um projeto de fã, independente. Não é afiliado nem aprovado pela Grinding Gear Games. Path of Exile é marca da Grinding Gear Games.<br>
+Orbwise is an independent fan project. It is not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.</sub>

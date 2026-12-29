@@ -1,5 +1,5 @@
-PoeBal - CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA)
-PoeBal - END USER LICENSE AGREEMENT (EULA)
+Orbwise - CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA)
+Orbwise - END USER LICENSE AGREEMENT (EULA)
 
 (English version below.)
 
@@ -7,11 +7,11 @@ PoeBal - END USER LICENSE AGREEMENT (EULA)
 PORTUGUÊS
 =====================================================================
 
-Ao instalar ou usar o PoeBal ("o Software"), você concorda com estes termos.
+Ao instalar ou usar o Orbwise ("o Software"), você concorda com estes termos.
 Se não concordar, não instale nem use o Software.
 
 1. LICENÇA
-O autor do PoeBal concede a você uma licença gratuita, pessoal, não exclusiva
+O autor do Orbwise concede a você uma licença gratuita, pessoal, não exclusiva
 e intransferível para instalar e usar o Software nos seus computadores, para
 uso pessoal e não comercial.
 
@@ -29,7 +29,7 @@ O Software é licenciado, não vendido. Todos os direitos não concedidos
 expressamente aqui ficam com o autor.
 
 4. PATH OF EXILE E GRINDING GEAR GAMES
-O PoeBal é um projeto de fã, independente. Não é afiliado, patrocinado nem
+O Orbwise é um projeto de fã, independente. Não é afiliado, patrocinado nem
 aprovado pela Grinding Gear Games. "Path of Exile", seus nomes, imagens e
 dados pertencem à Grinding Gear Games.
 O Software usa apenas APIs públicas e documentadas da Grinding Gear Games e não
@@ -66,11 +66,11 @@ Novas versões do Software podem vir com uma nova versão deste contrato.
 ENGLISH
 =====================================================================
 
-By installing or using PoeBal ("the Software"), you agree to these terms.
+By installing or using Orbwise ("the Software"), you agree to these terms.
 If you do not agree, do not install or use the Software.
 
 1. LICENSE
-The author of PoeBal grants you a free, personal, non-exclusive,
+The author of Orbwise grants you a free, personal, non-exclusive,
 non-transferable license to install and use the Software on your computers
 for personal, non-commercial use.
 
@@ -88,7 +88,7 @@ The Software is licensed, not sold. All rights not expressly granted here
 are reserved by the author.
 
 4. PATH OF EXILE AND GRINDING GEAR GAMES
-PoeBal is an independent fan project. It is not affiliated with, sponsored
+Orbwise is an independent fan project. It is not affiliated with, sponsored
 or endorsed by Grinding Gear Games. "Path of Exile", its names, images and
 data belong to Grinding Gear Games.
 The Software uses only public, documented Grinding Gear Games APIs and does
